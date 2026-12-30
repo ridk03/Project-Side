@@ -11,8 +11,8 @@ export function Root() {
         schema={chartSchema}
         width={1280}
         height={720}
-        fps={30}
-        durationInFrames={165}
+        fps={60}
+        durationInFrames={330}
         defaultProps={{
           title: 'Pesanan mingguan',
           subtitle: 'Data contoh untuk demonstrasi animasi',

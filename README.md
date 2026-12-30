@@ -14,7 +14,7 @@ npm run dev
 Remotion Studio akan terbuka di browser. Pilih **Templates → AnimatedBars**, lalu gunakan tab Props untuk mengubah judul, subjudul, unit, dan lima label serta nilai. Data awal adalah contoh fiktif, bukan data penjualan sebenarnya. Kelima batang disusun sebagai sebuah template berbasis data.
 
 ## Render
-Video default (1280 × 720, 30 fps, 5,5 detik):
+Video default (1280 × 720, 60 fps, 5,5 detik):
 ```bash
 npm run build
 ```
