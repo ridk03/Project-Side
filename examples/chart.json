@@ -1,0 +1,27 @@
+{
+  "title": "Performa penjualan",
+  "subtitle": "Data fiktif untuk demonstrasi",
+  "unit": "Produk",
+  "bars": [
+    {
+      "label": "Jan",
+      "value": 20
+    },
+    {
+      "label": "Feb",
+      "value": 45
+    },
+    {
+      "label": "Mar",
+      "value": 0
+    },
+    {
+      "label": "Apr",
+      "value": 70
+    },
+    {
+      "label": "Mei",
+      "value": 100
+    }
+  ]
+}

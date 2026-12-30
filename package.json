@@ -1,0 +1,23 @@
+{
+  "name": "project-side",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts AnimatedBars out/animated-bars.mp4",
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.552",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.552",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3"
+  }
+}
